@@ -4,8 +4,8 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f3ed">
   <title>Still / Moving — Image Gallery</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="topbar"><a href="../index.html" class="brand"><span class="brand-mark">C<span>.</span></span><span>CODEALPHA<span class="brand-sub">PROJECT 01 / IMAGE GALLERY</span></span></a><a class="back-link" href="../index.html">← All projects</a></header>
+<body id="top">
+<header class="topbar"><a href="#gallery" class="brand"><span class="brand-mark">C<span>.</span></span><span>CODEALPHA<span class="brand-sub">PROJECT 01 / IMAGE GALLERY</span></span></a><a class="back-link" href="#gallery">↓ Explore gallery</a></header>
 <main class="page"><div class="intro"><div><div class="eyebrow"><i></i> VISUAL JOURNAL · VOL. 01</div><h1>Still <em>/</em> Moving</h1></div><p>A few little reminders to look up, look around, and let the light do its thing.</p></div>
 <div class="toolbar"><div class="filters" role="group" aria-label="Filter photos"><button class="filter active" data-filter="all">Everything <span>08</span></button><button class="filter" data-filter="nature">Outdoors</button><button class="filter" data-filter="architecture">Spaces</button><button class="filter" data-filter="details">Details</button></div><span class="count" id="count">08 FRAMES</span></div>
 <section class="gallery" id="gallery" aria-label="Photo gallery">
@@ -17,6 +17,7 @@
 <button class="tile" data-category="details" data-title="Petals, almost awake" data-location="MORNING NOTES"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=88" alt="Delicate pink flowers in gentle morning light" loading="lazy"><span class="tile-caption"><span>Petals, almost awake</span><small>MORNING NOTES</small></span><span class="tile-index">06</span></button>
 <button class="tile tile-wide" data-category="nature" data-title="Where the water turns gold" data-location="PACIFIC COAST"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=88" alt="Golden light on ocean waves along the coast" loading="lazy"><span class="tile-caption"><span>Where the water turns gold</span><small>PACIFIC COAST</small></span><span class="tile-index">07</span></button>
 <button class="tile" data-category="details" data-title="Small things, in focus" data-location="STUDIO STUDIES"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=88" alt="Minimal desk with a plant, books, and warm light" loading="lazy"><span class="tile-caption"><span>Small things, in focus</span><small>STUDIO STUDIES</small></span><span class="tile-index">08</span></button>
-</section><div class="gallery-foot"><span>08 MOMENTS / AROUND THE WORLD</span><a href="../index.html">Back to the collection ↗</a></div></main>
+</section><div class="gallery-foot"><span>08 MOMENTS / AROUND THE WORLD</span><a href="#top">Back to top ↑</a></div></main>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true"><button class="close" aria-label="Close image viewer">×</button><button class="prev" aria-label="Previous image">←</button><figure><img id="lightbox-img" alt=""><figcaption><span id="lightbox-title"></span><small id="lightbox-location"></small><b id="lightbox-count"></b></figcaption></figure><button class="next" aria-label="Next image">→</button><div class="lightbox-help">USE ← → KEYS TO NAVIGATE · ESC TO CLOSE</div></div><script src="script.js"></script>
 </body></html>
+
